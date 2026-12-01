@@ -1,3 +1,5 @@
+> **Moved:** this history continues, merged with its regulations, session-laws and constitution companions, at [lexifina/united-states-texas-law](https://github.com/lexifina/united-states-texas-law). This copy is archived and kept for existing forks.
+
 # Texas: law history in git
 
 <picture>
